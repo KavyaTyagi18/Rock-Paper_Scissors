@@ -1,4 +1,4 @@
-# 🎮 Rock Paper Scissors Game
+#  Rock Paper Scissors Game
 
 An interactive **Rock Paper Scissors** game developed using **HTML5, CSS3, and JavaScript**. This project demonstrates DOM manipulation, event handling, random choice generation, score tracking, and responsive UI design.
 
@@ -12,16 +12,16 @@ An interactive **Rock Paper Scissors** game developed using **HTML5, CSS3, and J
 
 ## ✨ Features
 
-- 🎯 Interactive Rock, Paper, Scissors gameplay
-- 🤖 Computer generates random moves
-- 🏆 Live score tracking for User and Computer
-- ⚡ Instant winner announcement after every round
-- 🎨 Clean and attractive user interface
-- 📱 Responsive design for different screen sizes
+-  Interactive Rock, Paper, Scissors gameplay
+-  Computer generates random moves
+-  Live score tracking for User and Computer
+-  Instant winner announcement after every round
+-  Clean and attractive user interface
+-  Responsive design for different screen sizes
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - HTML5
 - CSS3
@@ -29,7 +29,7 @@ An interactive **Rock Paper Scissors** game developed using **HTML5, CSS3, and J
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Rock-Paper_Scissors/
@@ -44,7 +44,7 @@ Rock-Paper_Scissors/
 
 ---
 
-## 🎮 How to Play
+##  How to Play
 
 1. Click on **Rock**, **Paper**, or **Scissors**.
 2. The computer randomly selects its choice.
@@ -53,7 +53,7 @@ Rock-Paper_Scissors/
 
 ---
 
-## 💡 Concepts Used
+## Concepts Used
 
 - DOM Manipulation
 - Event Listeners
@@ -64,7 +64,7 @@ Rock-Paper_Scissors/
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 -  Add sound effects
 -  Dark/Light mode
@@ -74,8 +74,8 @@ Rock-Paper_Scissors/
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Kavya Tyagi**
 
-⭐ If you like this project, don't forget to **Star** this repository!
+ If you like this project, don't forget to **Star** this repository!
